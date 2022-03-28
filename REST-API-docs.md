@@ -1,0 +1,2 @@
+- Send authorization request (POST) to http://playground.tesonet.lt/v1/tokens to generate token with body: {"username": "tesonet", "password": "partyanimal"}. (Don't forget Content-Type)
+- Get servers list from http://playground.tesonet.lt/v1/servers. Add header to request: Authorization: Bearer <token>
